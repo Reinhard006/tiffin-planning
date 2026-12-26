@@ -1,0 +1,95 @@
+www.wikipedia.org
+Server:  UnKnown
+Address:  240c::6666  IPv6
+
+Non-authoritative answer:
+Name:    dyna.wikimedia.org
+Addresses:  2001:df2:e500:ed1a::1  IPv6
+          103.102.166.224  IPv4
+Aliases:  www.wikipedia.org
+
+
+
+www.amazon.in
+Server:  UnKnown
+Address:  240c::6666  IPv6
+
+Non-authoritative answer:
+Name:    cf.c95e7e602-frontier.amazon.in
+Addresses:  2600:9000:23d1:4000:8:b109:e16:f681  IPv6
+          2600:9000:23d1:e600:8:b109:e16:f681  IPv6
+          2600:9000:23d1:2a00:8:b109:e16:f681  IPv6
+          2600:9000:23d1:9e00:8:b109:e16:f681  IPv6
+          2600:9000:23d1:1800:8:b109:e16:f681  IPv6
+          2600:9000:23d1:ee00:8:b109:e16:f681  IPv6
+          2600:9000:23d1:a800:8:b109:e16:f681  IPv6
+          2600:9000:23d1:5c00:8:b109:e16:f681  IPv6
+          18.161.109.181  IPv4
+Aliases:  www.amazon.in
+          tp.c95e7e602-frontier.amazon.in
+
+
+
+github.com
+Server:  UnKnown
+Address:  240c::6666  IPv6
+
+Non-authoritative answer:
+Name:    github.com
+Address:  20.247.166.64  IPv4
+
+
+
+india.gov.in
+Server:  UnKnown
+Address:  240c::6666  IPv6
+
+DNS request timed out.
+    timeout was 2 seconds.
+Non-authoritative answer:
+DNS request timed out.
+    timeout was 2 seconds.
+Name:    india.gov.in
+Address:  103.70.96.6  IPv4
+
+
+
+microsoft.com
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  240c::6666  IPv6
+
+Non-authoritative answer:
+Name:    microsoft.com
+Addresses:  2603:1061:14:141::1  IPv6
+          150.171.110.65  IPv4
+
+
+
+DNS hierarchy
+www.wikipedia.org: . -> .org -> wikipedia.org -> www.wikipedia.org
+www.amazon.in: . -> .in -> amazon.in -> www.amazon.in
+github.com: . -> .com -> github.com
+india.gov.in: . -> .in -> gov.in -> india.gov.in
+microsoft.com: . -> .com -> microsoft.com
+
+
+
+Network requests (en.wikipedia.org)
+
+| Name              | Method | Status | Type     |
+|-------------------|--------|--------|----------|
+| Pranavtiffin12345 | GET    | 404    | document |
+| enwiki-25.svg     | GET    | 200    | svg+xml  |
+| events?hasty=true | POST   | 202    | ping     |
+
+Tiffin network map
+
+| Action                                  | Protocol | Status code |
+|-----------------------------------------|----------|-------------|
+| Open menu page                          | HTTPS    | 200         |
+| Open a deleted meal page                | HTTPS    | 404         |
+| Place an order while the server crashes | HTTPS    | 500         |
+| Send the confirmation email             | SMTP     | none        |
+| Upload meal photos                      | FTP      | none        |
