@@ -1,0 +1,5 @@
+Veg Thali - ₹100
+Jain Thali - ₹110
+Paneer Meal - ₹130
+Dal Rice - ₹80
+Roti Sabzi - ₹70
