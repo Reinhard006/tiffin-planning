@@ -1,0 +1,46 @@
+MealBox
+
+Developer: Make a page where people can order a lunch or dinner tiffin.
+Developer: Add UPI payment when someone places a tiffin order.
+
+Tester: Check that nobody can pick a delivery time after it is closed.
+Tester: Confirm the total price is right when extra rotis are added.
+
+Designer: Draw a daily menu that clearly shows veg and Jain food.
+Designer: Plan easy steps to choose the tiffin, time and address.
+
+Data analyst: Find which dishes people order most on each day.
+Data analyst: Count which areas get late tiffin delivery most often.
+
+AI engineer: Teach a model to guess how many tiffins are needed tomorrow.
+AI engineer: Set up meal suggestions using what the customer ordered before.
+
+Emerging jobs
+
+1. AI/ML Engineer - Builds intelligent systems and machine-learning models.
+
+2. Cybersecurity Analyst - Protects organizations from cyberattacks and data breaches.
+
+3. Cloud Architect - Designs and manages scalable cloud infrastructure.
+
+4. Data Scientist - Uses data analytics and AI to solve business problems.
+
+5. Robotics Engineer - Develops intelligent robots and automation systems.
+
+Sixth member - Cybersecurity Analyst: Protect customers' addresses and payment details from theft
+
+|---------------------------|------------------------|-----------------------|---------------------------|
+| Factor                    | Zoho (product company) | TCS (service company) | Your tiffin app (MealBox) |
+|---------------------------|------------------------|-----------------------|---------------------------|
+| Who pays them             | Software users         | Client companies      | Customers                 |
+| What they sell or deliver | Software               | IT services           | Tiffin meals              |
+| A typical work item       | Add a CRM feature      | Fix a bank system     | Add a meal slot           |
+|---------------------------|------------------------|-----------------------|---------------------------|
+
+Team tools
+
+GitHub: Push the code for the "Sunday special menu" screen and open a pull request
+
+Slack: Announce to the team that the "Sunday special menu" is ready for testing
+
+Jira: Assign a "Sunday special menu" ticket to the tester and move it to In Progress
